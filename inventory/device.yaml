@@ -1,0 +1,18 @@
+devices:
+  - name: R1
+    hostname: ROUTER_1_IP
+    device_type: cisco_ios
+    username: YOUR_USERNAME
+    password: YOUR_PASSWORD
+    secret: YOUR_ENABLE_SECRET
+    groups:
+      - routers
+
+  - name: R2
+    hostname: ROUTER_2_IP
+    device_type: cisco_ios
+    username: YOUR_USERNAME
+    password: YOUR_PASSWORD
+    secret: YOUR_ENABLE_SECRET
+    groups:
+      - routers
